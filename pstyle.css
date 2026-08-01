@@ -1,0 +1,431 @@
+/* Mobile screens (Default size) */
+.brand-logo {
+    height: 35px;
+    width: auto;
+}
+
+/* Tablets and Desktops (768px and up) */
+@media (min-width: 768px) {
+    .brand-logo {
+        height: 50px; /* Larger logo on desktop */
+    }
+}
+
+/* Custom Header Background Color */
+.card-header.bg-primary-subtle {
+    background-color: #e8f0fe !important; /* Soft blue header color */
+}
+
+/* List Item Hover & Border Styling */
+.list-group-item-action {
+    color: #3c4043;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.list-group-item-action:hover {
+    background-color: #f8f9fa;
+    color: #1a73e8; /* Blue text on hover */
+}
+
+/* Right Chevron Arrow Styling */
+.list-group-item .bi-chevron-right {
+    font-size: 0.9rem;
+    transition: transform 0.2s ease;
+}
+
+.list-group-item:hover .bi-chevron-right {
+    transform: translateX(3px); /* Subtle arrow move effect on hover */
+    color: #1a73e8 !important;
+}
+
+/* Card Container Styling */
+.feature-card {
+    background-color: #f8fafd; /* Soft light blue/grey background */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Rounded Square Icon Badge */
+.icon-badge {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px; /* Smooth rounded corners for the icon box */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Specific Badge Background Colors */
+.bg-primary {
+    background-color: #2b6bf3 !important; /* Vivid Blue */
+}
+
+.bg-success {
+    background-color: #10b981 !important; /* Emerald Green */
+}
+
+.bg-orange {
+    background-color: #f97316 !important; /* Vibrant Orange */
+}
+/* Dark Navy Footer Background */
+.footer-section {
+    background-color: #0b1120; /* Deep navy blue background */
+    color: #94a3b8;
+}
+
+/* Custom Text and Brand Colors */
+.text-muted-light {
+    color: #94a3b8 !important; /* Soft grey text color */
+}
+
+.text-primary-blue {
+    color: #2563eb !important; /* Bright primary blue accent */
+}
+
+/* Footer Navigation Links */
+.footer-links li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff; /* Turns white on hover */
+    padding-left: 4px; /* Subtle slide effect on hover */
+}
+
+/* Contact Info Item Styles */
+.contact-info li {
+    color: #94a3b8;
+    font-size: 0.95rem;
+}
+
+/* Footer Brand Logo */
+.footer-logo {
+    height: 38px;
+    width: 38px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Thin Custom Divider Line */
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.1);
+    opacity: 1;
+}
+
+/* Heading letter spacing */
+.tracking-wider {
+    letter-spacing: 0.08em;
+    font-size: 0.85rem;
+}
+/* Hero Section Background */
+.hero-section {
+    background: linear-gradient(135deg, #f8faff 0%, #edf3ff 100%);
+}
+
+/* Custom Text Primary Color */
+.text-primary-blue {
+    color: #2563eb !important;
+}
+
+/* Badge Dot Styling */
+.badge-dot {
+    width: 6px;
+    height: 6px;
+    background-color: #2563eb;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.fs-7 {
+    font-size: 0.85rem;
+}
+
+/* Dark Button Styling */
+.btn-dark-custom {
+    background-color: #0f172a;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-dark-custom:hover {
+    background-color: #1e293b;
+    transform: translateY(-2px);
+    color: #ffffff;
+}
+
+/* Image Card & Border Shadow Frame */
+.hero-image-wrapper {
+    max-width: 500px;
+}
+
+.image-card-frame {
+    border: 10px solid #ffffff; /* White outer frame border */
+    border-radius: 2rem !important;
+    background-color: #ffffff;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08) !important;
+}
+
+.image-card-frame img {
+    height: 520px;
+    object-fit: cover;
+}
+
+/* Floating Badge Position */
+.floating-badge {
+    left: -40px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(8px);
+}
+
+.badge-icon {
+    width: 44px;
+    height: 44px;
+    background-color: #eff6ff;
+    color: #2563eb;
+}
+
+/* Letter Spacing Utility */
+.tracking-wider {
+    letter-spacing: 0.05em;
+    font-size: 0.7rem;
+}
+
+/* Responsive adjustment for small screens */
+@media (max-width: 768px) {
+    .floating-badge {
+        left: 10px;
+        top: 20px;
+        transform: none;
+    }
+    
+    .image-card-frame img {
+        height: 380px;
+    }
+}
+
+
+
+/* Continuous floating animation for the 100% Pass Rate badge */
+@keyframes float {
+    0% {
+        transform: translateY(-50%) translateY(0px);
+    }
+    50% {
+        transform: translateY(-50%) translateY(-10px); /* Moves up 10px */
+    }
+    100% {
+        transform: translateY(-50%) translateY(0px);
+    }
+}
+
+.floating-badge {
+    animation: float 3s ease-in-out infinite; /* Runs smoothly on loop */
+}
+
+/* Hover lift effect for the profile image card */
+.image-card-frame {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.image-card-frame:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Dark Button Styling with forced black text */
+.btn-dark-custom {
+    background-color: #0f172a !important;
+    color: #000000 !important; /* Forces text to black */
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-dark-custom i {
+    color: #000000 !important; /* Forces arrow icon to black */
+}
+
+.btn-dark-custom:hover {
+    background-color: #1e293b !important;
+    color: #000000 !important; /* Keeps text black on hover */
+    transform: translateY(-2px);
+}
+
+/* Blue Accent Color */
+.text-primary-blue {
+    color: #3b82f6 !important; /* Bright royal blue */
+}
+
+/* Badge Styling */
+.badge-dot {
+    width: 6px;
+    height: 6px;
+    background-color: #3b82f6;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.fs-7 {
+    font-size: 0.8rem;
+}
+
+/* Buttons Styling */
+.btn-dark-hero {
+    background-color: #0b1120 !important;
+    color: #ffffff !important;
+    border: 1px solid #0b1120;
+    transition: all 0.2s ease;
+}
+
+.btn-dark-hero:hover {
+    background-color: #1e293b !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+.btn-outline-hero {
+    background-color: #ffffff;
+    color: #0f172a !important;
+    border: 1px solid #e2e8f0;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-hero:hover {
+    background-color: #f8fafc;
+    border-color: #cbd5e1;
+    transform: translateY(-2px);
+}
+
+/* Stats Section Styling */
+.tracking-wider {
+    letter-spacing: 0.08em;
+    font-size: 0.75rem;
+    color: #94a3b8 !important;
+}
+
+.bg-light-gray {
+    background-color: #e2e8f0;
+    opacity: 0.6;
+}
+/* Outline Hero Button with Border */
+.btn-outline-hero {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border: 2px solid #cbd5e1 !important; /* Visible light grey-blue border */
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-outline-hero:hover {
+    background-color: #f8fafc !important;
+    border-color: #94a3b8 !important; /* Slightly darker border on hover */
+    color: #0d6efd !important; /* Primary blue text on hover */
+    transform: translateY(-2px);
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  background-color: #ffffff; /* Or a soft gradient */
+}
+
+#particle-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.content {
+  position: relative;
+  z-index: 1; /* Keep cards and text above particles */
+} 
+
+/* Floating Keyframe Animation */
+@keyframes floatAnimation {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Animation Classes */
+.animate-float-slow {
+  animation: floatAnimation 4s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatAnimation 4s ease-in-out infinite 2s;
+}
+
+/* Floating Badges Styling */
+.badge-card {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+  z-index: 10;
+}
+
+.badge-card:hover {
+  transform: translateY(-12px) scale(1.03) !important;
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Badge Absolute Positioning */
+.badge-top-right {
+  top: 20px;
+  right: -20px;
+}
+
+.badge-bottom-left {
+  bottom: 20px;
+  left: -20px;
+}
+
+/* Responsive adjustment for small screens */
+@media (max-width: 576px) {
+  .badge-top-right {
+    right: 0px;
+    top: -10px;
+  }
+  .badge-bottom-left {
+    left: 0px;
+    bottom: -10px;
+  }
+}
+
+/* Portrait Card Frame */
+.portrait-frame {
+  border-radius: 2.5rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+.portrait-img {
+  border-radius: 2rem;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+/* Custom Checklist Pills */
+.custom-pill {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 1rem;
+}
